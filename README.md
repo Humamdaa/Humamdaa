@@ -11,6 +11,17 @@
   <a href="https://humam-portfolio-flax.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-168B86?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit portfolio" /></a>
 </p>
 
+## Navigation
+
+- [About Me](#about-me)
+- [Featured Projects](#featured-projects)
+- [Technical Skills](#technical-skills)
+- [Professional Experience](#professional-experience)
+- [Education, Training & Recognition](#education-training--recognition)
+- [Current Engineering Interests](#current-engineering-interests)
+- [GitHub Activity](#github-activity)
+- [Contact](#contact)
+
 ## About Me
 
 I'm a **Software Engineer and Information Technology Engineering student at Damascus University**, specializing in Artificial Intelligence, with professional experience in backend and full-stack development and practical project work across AI, machine learning, computer vision, and data analysis.
