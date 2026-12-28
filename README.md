@@ -50,7 +50,22 @@ An offline-first mobile gallery combining on-device computer vision with semanti
 - **Product focus:** Private, local-first photo organization and natural-language image discovery.
 - **Stack:** Flutter, Dart, Python, FastAPI, TensorFlow Lite, EfficientNetB0, YOLO, MobileFaceNet, SQLite, Riverpod, Universal Sentence Encoder.
 
-### 3. Scalable E-Commerce Backend — Performance Engineering
+### 3. AR Word Search — Real-Time Classical Computer Vision
+
+[Source code](https://github.com/Humamdaa/ar-wordsearch-cv)
+
+A desktop computer-vision application that detects printed word-search grids from a webcam, video, or still images, recognizes English and Arabic letters, solves target words, and projects the found paths back onto the original view as augmented-reality overlays.
+
+- **Computer vision pipeline:** Image preprocessing, quadrilateral grid detection, perspective rectification using homography, cell segmentation, and glyph normalization.
+- **Recognition:** Classical OpenCV/NumPy template matching for English A–Z and Arabic letters, including Arabic dot-feature analysis.
+- **Real-time processing:** Feature tracking with Lucas–Kanade optical flow, RANSAC-based motion estimation, and temporal evidence aggregation across frames.
+- **Search algorithms:** Eight-direction straight-line search and trie-pruned depth-first search for free paths that can turn between neighboring cells.
+- **Validation:** Includes synthetic and photographed test cases, recognition benchmarks, and a from-scratch NumPy implementation validated against OpenCV. Recorded offline validation is documented in the repository; live camera validation remains an ongoing check.
+- **Stack:** Python, OpenCV, NumPy, classical computer vision, image processing, homography, template matching, optical flow, DFS, and trie-based search.
+
+*This project demonstrates practical computer vision and algorithm engineering without relying on a deep-learning recognition model.*
+
+### 4. Scalable E-Commerce Backend — Performance Engineering
 
 [Team repository](https://github.com/fouaddalloul1/ecommerce)
 
@@ -64,7 +79,7 @@ A Laravel backend engineering project focused on correctness and behavior under 
 
 The repository documents local test results and observed bottlenecks; I avoid presenting unverified throughput or percentage improvements as production performance claims.
 
-### 4. Medical Conferences & CPD Management Platform
+### 5. Medical Conferences & CPD Management Platform
 
 Professional volunteer project · Ministry of Health
 
@@ -76,7 +91,7 @@ A platform supporting medical conferences and continuing professional developmen
 
 *This is an organizational project. Its private source code is not linked or published here.*
 
-### 5. Halaqat — Quran Study Circle Management
+### 6. Halaqat — Quran Study Circle Management
 
 [Mobile/platform repository](https://github.com/Humamdaa/halaqat-platform) · [Registration portal](https://github.com/Humamdaa/halaqat-join)
 
