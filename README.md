@@ -22,6 +22,21 @@ I enjoy turning complex requirements into maintainable software: modeling data a
 
 > Building reliable systems. Engineering intelligent solutions.
 
+## Engineering Focus Areas
+
+A visual overview of four areas I work with across software engineering and applied AI. These are engineering domains and project capabilities—not claims that each graphic represents a separate shipped product.
+
+<p align="center">
+  <img src="assets/engineering-focus.svg" width="100%" alt="Four engineering illustrations: computer vision scanning, deep learning networks, data analysis dashboards, and NLP and language model processing." />
+</p>
+
+| Focus area | Related work and tools |
+|---|---|
+| **Computer Vision** | [AR Word Search](https://github.com/Humamdaa/ar-wordsearch-cv) — OpenCV, image processing, grid detection, OCR-style character recognition, and optical flow. |
+| **Deep Learning** | [PixMind / SmartStudio](https://github.com/Humamdaa/SmartStudio) — TensorFlow Lite, EfficientNetB0, YOLO, MobileFaceNet, and on-device inference. |
+| **Data Analysis** | SQL, Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook, and Power BI for analysis, reporting, and KPI visualization. |
+| **NLP & LLM Processing** | NLP training and practical AI integration, including the controlled Gemini assistant in [Kart Nard](https://github.com/Humamdaa/kart-nard-backend). |
+
 ## Featured Engineering Projects
 
 The projects below are selected for their engineering depth and the problems they demonstrate—not simply their recency.
