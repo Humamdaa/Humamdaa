@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Humam Daas — Software Engineer</title>
+  <desc id="desc">A dark engineering architecture illustration connecting backend engineering, full-stack development, and applied artificial intelligence.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#081522"/><stop offset="1" stop-color="#101f31"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#57d6e8"/><stop offset="1" stop-color="#66e0b5"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#2aa9c5" stop-opacity=".22"/><stop offset="1" stop-color="#2aa9c5" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8eb4c9" stroke-opacity=".08" stroke-width="1"/></pattern>
+    <filter id="soft"><feGaussianBlur stdDeviation="9"/></filter>
+  </defs>
+  <rect width="1200" height="420" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="420" rx="24" fill="url(#grid)"/>
+  <ellipse cx="920" cy="205" rx="300" ry="230" fill="url(#glow)"/>
+  <g fill="none" stroke="#4dbed0" stroke-opacity=".35" stroke-width="1.5">
+    <path d="M740 95H835L895 155H1000"/><path d="M740 210H850L900 210H1040"/><path d="M740 325H835L895 265H1000"/>
+    <path d="M900 155V265"/><path d="M835 95V325"/>
+  </g>
+  <g fill="none" stroke="#63d9c0" stroke-opacity=".8" stroke-width="2">
+    <path d="M740 95H835L895 155H1000"><animate attributeName="stroke-opacity" values=".25;.95;.25" dur="4s" repeatCount="indefinite"/></path>
+    <path d="M740 325H835L895 265H1000"><animate attributeName="stroke-opacity" values=".95;.25;.95" dur="5s" repeatCount="indefinite"/></path>
+  </g>
+  <g fill="#102c3b" stroke="#4fc7d8" stroke-width="1.5">
+    <rect x="860" y="130" width="88" height="50" rx="10"/><rect x="860" y="185" width="88" height="50" rx="10"/><rect x="860" y="240" width="88" height="50" rx="10"/>
+    <circle cx="1040" cy="155" r="24"/><circle cx="1040" cy="265" r="24"/>
+  </g>
+  <g fill="#bcecf0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" text-anchor="middle">
+    <text x="904" y="159">API</text><text x="904" y="214">DATA</text><text x="904" y="269">JOBS</text><text x="1040" y="159">AI</text><text x="1040" y="269">APP</text>
+  </g>
+  <g fill="#65d9c5">
+    <circle r="4"><animateMotion dur="5s" repeatCount="indefinite" path="M740 95H835L895 155H1000"/></circle>
+    <circle r="3"><animateMotion dur="6s" repeatCount="indefinite" path="M740 325H835L895 265H1000"/></circle>
+    <circle r="3"><animateMotion dur="4s" repeatCount="indefinite" path="M740 210H850L900 210H1040"/></circle>
+  </g>
+  <g fill="none" stroke="#7ed9e4" stroke-opacity=".35">
+    <circle cx="1040" cy="210" r="76" stroke-dasharray="3 9"><animateTransform attributeName="transform" type="rotate" from="0 1040 210" to="360 1040 210" dur="32s" repeatCount="indefinite"/></circle>
+    <circle cx="1040" cy="210" r="104" stroke-dasharray="1 12"/>
+  </g>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <text x="72" y="92" fill="#70d9d2" font-size="15" font-weight="600" letter-spacing="4">ENGINEERING • SYSTEMS • INTELLIGENCE</text>
+    <text x="68" y="174" fill="#f3f8fc" font-size="58" font-weight="750" letter-spacing="-1.8">HUMAM DAAS</text>
+    <text x="72" y="220" fill="#c6d9e7" font-size="27" font-weight="500">Software Engineer</text>
+    <path d="M72 248H430" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
+    <text x="72" y="286" fill="#d9e8ef" font-size="17">Backend Engineering  <tspan fill="#5ed5cb">|</tspan>  Full-Stack  <tspan fill="#5ed5cb">|</tspan>  Applied AI</text>
+    <text x="72" y="332" fill="#8faebf" font-size="17">Building reliable systems.</text>
+    <text x="72" y="358" fill="#8faebf" font-size="17">Engineering intelligent solutions.</text>
+  </g>
+  <g fill="#5ed5cb"><circle cx="740" cy="95" r="4"/><circle cx="740" cy="210" r="4"/><circle cx="740" cy="325" r="4"/></g>
+</svg>
