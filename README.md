@@ -1,136 +1,169 @@
-# Hi, I'm Humam Daas 👋
+<!-- Hero banner -->
+<p align="center">
+  <img src="assets/hero.svg" alt="Humam Daas — Software Engineer. Backend Engineering, Full-Stack Development, and Applied AI." width="100%" />
+</p>
 
-### Software Engineer | AI Engineer | Backend & Automation
+<p align="center">
+  <a href="https://www.linkedin.com/in/humam-daas-3a41b127a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:homamdaas11@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://humam-portfolio-flax.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-168B86?style=flat&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+</p>
 
-I build backend-focused and full-stack applications, design reliable APIs and data-driven systems, and develop practical AI solutions. My interests span software architecture, workflow automation, machine learning, NLP, computer vision, and data analysis.
+## About
 
-- 💻 **Software Engineering:** Full-stack development, backend systems, REST APIs, database design, and performance optimization.
-- 🏗️ **Backend Architecture:** Modular monoliths, SOLID, design patterns, background processing, and distributed-system concepts.
-- 🤖 **AI Engineering:** Machine Learning, NLP, Computer Vision, embeddings, semantic search, and AI-powered applications.
-- ⚙️ **Automation & Quality:** Workflow automation, browser/desktop automation, background jobs, testing, and CI/CD.
-- 📊 **Data Analysis:** Training with **Yasmin AI**, with a focus on Python-based data analysis and visualization.
-- 🌐 **Portfolio:** [Visit my personal website](https://humam-portfolio-flax.vercel.app/)
+I'm an **Information Technology Engineering student at Damascus University**, specializing in Artificial Intelligence, with hands-on professional experience building backend services and full-stack applications.
 
-I'm interested in opportunities across **Software Engineering, Backend Development, AI Engineering, and Automation Engineering**, where I can build useful products and contribute to real engineering teams.
+I enjoy turning complex requirements into maintainable software: modeling data and business rules, designing APIs, improving performance, and integrating intelligent capabilities into useful products. My work spans backend engineering, web and mobile development, database systems, applied AI, and automation.
 
----
+- **Current focus:** Backend engineering, software architecture, performance, and practical AI.
+- **Education:** B.Sc. in Information Technology Engineering — Artificial Intelligence specialization; expected 2027.
+- **Location:** Damascus, Syria.
+- **Engineering approach:** Understand the domain, design for correctness, measure behavior, and build for maintainability.
 
-## 🧰 Technical Skills
+> Building reliable systems. Engineering intelligent solutions.
 
-### Software & Backend Engineering
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+## Featured Engineering Projects
 
-**Core:** REST APIs, WebSockets, Authentication & Authorization, RBAC, API integrations, database modeling, transactional business logic, and performance optimization.
+The projects below are selected for their engineering depth and the problems they demonstrate—not simply their recency.
 
-### Architecture & Distributed Systems
-- Modular Architecture, Modular Monolith, SOLID, and Design Patterns
-- Background jobs and queues: **BullMQ**, Laravel Queues
-- Redis, caching, distributed locking, concurrency control, and load balancing
-- **Currently developing:** Microservices, Event-Driven Architecture, Apache Kafka, and Transactional Outbox
+### 1. Kart Nard — Board Game Rental & E-Commerce Platform
 
-*Microservices, Kafka, Event-Driven Architecture, and Transactional Outbox are areas of training and continued learning.*
+[Backend repository](https://github.com/Humamdaa/kart-nard-backend) · [Original team repository](https://github.com/Aya-Husien/kart-nard) · [Live platform](https://kartnard.aishat.duckdns.org/)
 
-### AI, Machine Learning & Data
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=222)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+A collaborative bootcamp project for managing board-game rentals and purchases. The backend is structured as a **modular monolith**, with domain-focused modules and transactional workflows.
 
-- Machine Learning, Deep Learning, NLP, and Computer Vision
-- Text preprocessing, feature extraction, text classification, and model evaluation
-- Embeddings, semantic search, TensorFlow Lite, and on-device inference
-- Data analysis, data preparation, exploratory analysis, and visualization
-- LLMs and RAG (currently learning and exploring)
-
-### Data Stores, DevOps & Engineering Tools
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
-- **Databases & ORM:** PostgreSQL, MySQL, MongoDB, Redis, SQLite, Supabase, Prisma, Sequelize, TypeORM
-- **DevOps:** Docker, Linux, Nginx, Git, GitHub Actions, CI/CD
-- **Testing:** Jest, Vitest, PHPUnit, k6, Integration Testing, E2E Testing
-- **Automation:** n8n, Selenium, Pywinauto, BullMQ, scheduled/background jobs
-- **API & Developer Tools:** Swagger/OpenAPI, Postman
-
----
-
-## 🚀 Selected Projects
-
-### [Kart Nard — Board Game Rental & E-Commerce](https://github.com/Humamdaa/kart-nard-backend)
-A backend system for board-game rentals and purchases, including inventory, pricing, order lifecycle, and availability management.
-
-- **My work:** Backend architecture and implementation using a modular monolith approach.
-- **Highlights:** Transactions, concurrency handling, Redis caching, BullMQ jobs, scheduled operations, automated tests, and CI/CD.
+- **My engineering focus:** Backend implementation and architecture, data modeling, business rules, and integration.
+- **Engineering highlights:** Inventory and rental availability, transactional operations, concurrency control and database locking, Redis caching, BullMQ background jobs, scheduled processing, recovery flows, automated testing, and CI/CD.
+- **AI integration:** A Gemini-powered assistant that invokes controlled backend functions.
 - **Stack:** NestJS, TypeScript, PostgreSQL, Sequelize, Redis, BullMQ, Vitest, Swagger, GitHub Actions.
-- **Live website:** [kartnard.aishat.duckdns.org](https://kartnard.aishat.duckdns.org/)
 
-### PixMind — Smart AI Photo Gallery
-An offline-first smart gallery that uses on-device AI to organize and search photos.
+*This is a modular monolith—not a microservices system. Features delivered collaboratively are presented as team capabilities; the contribution line identifies my backend focus.*
 
-- **Highlights:** Visual similarity search, embeddings, OCR, object detection, and face-based organization.
-- **Stack:** Flutter, Python, FastAPI, TensorFlow Lite, EfficientNetB0, YOLO, MobileFaceNet, SQLite.
+### 2. PixMind (SmartStudio) — AI-Powered Photo Gallery
 
-### Scalable E-Commerce Backend
-A backend engineering project focused on performance, reliability, and scalability.
+[Flutter application](https://github.com/Humamdaa/SmartStudio) · [Text embedding service](https://github.com/Humamdaa/SmartStudio-Text-Embedding-Backend)
 
-- **Highlights:** Caching, queues, distributed locking, race-condition handling, cache-stampede protection, and load balancing.
-- **Performance testing:** k6 tests targeting 100 concurrent users; Nginx load balancing across three application servers.
-- **Stack:** Laravel 12, PHP, MySQL, Redis, Nginx, Laravel Queues, Sanctum, k6.
+An offline-first mobile gallery combining on-device computer vision with semantic image retrieval. The mobile app and its Python embedding service are components of the same project.
 
-### Medical Conferences & CPD Management Platform
-A platform for medical conference activities, physician registration, participation, and continuing professional development.
+- **Engineering highlights:** On-device inference, visual similarity search, object detection, OCR, face detection and person-based organization, image/text embeddings, and local embedding storage.
+- **AI architecture:** EfficientNetB0-based visual features, YOLO object detection, MobileFaceNet face processing, TensorFlow Lite inference, and a FastAPI text-embedding service. The retrieval pipeline uses normalized 256-dimensional vectors.
+- **Product focus:** Private, local-first photo organization and natural-language image discovery.
+- **Stack:** Flutter, Dart, Python, FastAPI, TensorFlow Lite, EfficientNetB0, YOLO, MobileFaceNet, SQLite, Riverpod, Universal Sentence Encoder.
 
-- **My work:** Full-stack development, REST APIs, database models, dynamic forms, RBAC, eligibility rules, CPD points, and certificate generation.
+### 3. Scalable E-Commerce Backend — Performance Engineering
+
+[Team repository](https://github.com/fouaddalloul1/ecommerce)
+
+A Laravel backend engineering project focused on correctness and behavior under concurrent workloads.
+
+- **My contribution:** Implemented **7 of 10 non-functional requirements**.
+- **Engineering highlights:** Redis caching, asynchronous queues, distributed locking, race-condition handling, cache-stampede protection, modular service/repository architecture, and weighted Nginx load balancing.
+- **Deployment topology:** Three application servers behind Nginx.
+- **Load testing:** k6 scenarios targeting **100 concurrent users**.
+- **Stack:** Laravel 12, PHP, MySQL, Redis, Nginx, Apache, Laravel Queues, Sanctum, k6.
+
+The repository documents local test results and observed bottlenecks; I avoid presenting unverified throughput or percentage improvements as production performance claims.
+
+### 4. Medical Conferences & CPD Management Platform
+
+Professional volunteer project · Ministry of Health
+
+A platform supporting medical conferences and continuing professional development workflows.
+
+- **My role:** Full-Stack Developer (Volunteer).
+- **Engineering work:** REST APIs, physician registration and eligibility rules, dynamic registration forms, role-based access control, CPD points, participation tracking, frontend/backend integration, and certificate workflows.
 - **Stack:** NestJS, TypeScript, React, Prisma, PostgreSQL.
 
-### Halaqat — Quran Study Circle Management
-A management application for attendance, memorization progress, student performance, scoring, rankings, and reporting.
+*This is an organizational project. Its private source code is not linked or published here.*
 
-- **Stack:** Flutter, Dart, Supabase, PostgreSQL, React, Supabase Auth.
+### 5. Halaqat — Quran Study Circle Management
 
-### NLP Text Classification
-Academic NLP work involving preprocessing and classifying user questions into relevant medical categories.
+[Mobile/platform repository](https://github.com/Humamdaa/halaqat-platform) · [Registration portal](https://github.com/Humamdaa/halaqat-join)
 
-- **Focus:** Text preprocessing, feature representation, classification, and model evaluation.
-- **Tools:** Python and machine-learning/NLP workflows.
+An integrated multi-role system for managing study circles and student progress, combining a Flutter application with a React enrollment portal.
 
----
+- **Engineering highlights:** Supervisor, teacher, and student workflows; authentication and authorization; PostgreSQL Row-Level Security; attendance and memorization tracking; performance scoring and rankings; audited point adjustments; migrations; and invitation-based enrollment.
+- **Stack:** Flutter, Dart, Supabase, PostgreSQL, React.
 
-## 📚 Currently Learning & Exploring
+### Additional Projects
 
-- Microservices, Apache Kafka, Event-Driven Architecture, and Transactional Outbox
-- LLM applications, RAG, and practical AI integrations
-- NLP pipelines, sequence labeling, and model calibration
-- Scalable backend architecture and distributed systems
+| Project | Engineering focus | Technologies |
+|---|---|---|
+| [Field Operations Service](https://github.com/Humamdaa/field-ops-service) | Service requests, technician assignment rules, validation, filtering, and API documentation | Node.js, Express, MongoDB, Mongoose, Zod, Docker |
+| [Smart Flower Exhibition Planner](https://github.com/Humamdaa/Smart-Flower-Exhibition-Planner) | Rule-based expert system, A* search, heuristic planning, and optimization | Python, Experta, A* |
+| [Book Explorer](https://github.com/Humamdaa/book-explorer) | Flutter app with REST integration, local SQLite persistence, and CI | Flutter, Dart, SQLite, GitHub Actions |
+| [Alameen Automation](https://github.com/Humamdaa/alameen-pywinauto-automation) | Windows desktop workflow automation for ERP operations | Python, Pywinauto |
+| [Managing Things](https://github.com/Humamdaa/managing-things-Back) | Task-management backend and React frontend | NestJS, Prisma, MySQL, React |
 
----
+## Technical Expertise
 
-## 🤝 Let's Connect
+I organize my skills around engineering problems and systems. Technologies listed here reflect a mix of professional use, project implementation, and ongoing development—not a claim of equal proficiency in every tool.
+
+| Domain | Technologies and practices |
+|---|---|
+| **Backend Engineering** | TypeScript, JavaScript, Node.js, NestJS, Express, PHP, Laravel, Python, FastAPI; REST APIs, WebSockets, authentication, authorization, RBAC, validation, service-layer design |
+| **Architecture & Distributed Systems** | Modular monoliths, SOLID, design patterns, service/repository patterns, background processing, queues, idempotency, transactional workflows; continued study of microservices, event-driven architecture, Kafka, and transactional outbox |
+| **Database & Performance** | PostgreSQL, MySQL, MongoDB, Redis, SQLite, Supabase; Prisma, Sequelize, TypeORM, Eloquent; relational modeling, ACID transactions, indexing, query optimization, caching, concurrency control, distributed locking, load balancing, k6 |
+| **Applied AI & Machine Learning** | Python, machine learning, deep learning, NLP, computer vision, TensorFlow, TensorFlow Lite, embeddings, semantic search, on-device inference, model integration, expert systems, heuristic search |
+| **Frontend & Mobile** | React, Flutter, Dart, Riverpod, Tailwind CSS, API integration |
+| **DevOps & Quality** | Docker, Docker Compose, Linux, Nginx, Apache, Git, GitHub Actions, CI/CD, Jest, Vitest, PHPUnit, Postman, Swagger/OpenAPI, unit/integration/E2E testing |
+| **Automation** | n8n, Selenium, Pywinauto, Python scripting, workflow automation |
+
+**Developing areas:** LLM application patterns, retrieval-augmented generation (RAG), and deeper ML tooling. I keep these separate from capabilities demonstrated in completed projects.
+
+## Professional Experience
+
+### Full-Stack Developer (Volunteer) — Ministry of Health
+**November 2026 – Present** · NestJS, TypeScript, React, Prisma, PostgreSQL
+
+Contributing to a medical conferences and CPD management platform, including REST APIs, physician eligibility and registration workflows, dynamic forms, role-based access, participation tracking, CPD points, certificate workflows, and frontend/backend integration.
+
+### Full-Stack Developer — Ceybra
+**June 2025 – December 2025** · Laravel 12, PHP, MySQL, React
+
+Developed REST APIs across six ERP and education-management domains, including classes, weekly schedules, news, exams, teachers, and teaching-time workflows. Worked on Eloquent query optimization, schema improvements, role-aware validation, business logic, and React API integration within a three-developer team using Git branches, pull requests, and code reviews.
+
+### Backend Developer — Point Company
+**March 2025 – May 2025** · Laravel, PHP, MySQL
+
+Progressed from Backend Developer Intern and developed APIs for two Laravel applications: Zaker exam preparation and institute/student management. Worked with authentication, validation, API resources, services and repositories, query optimization, Laravel Telescope, eager loading, indexing, N+1 prevention, API testing, and frontend integration.
+
+### Independent Laravel Developer — Freelance / Project-Based
+**2024 – Present**
+
+Delivered project-based backend enhancements involving database operations, validation, and business logic.
+
+## Education, Training & Recognition
+
+- **B.Sc. Information Technology Engineering — Artificial Intelligence**, Damascus University · Expected 2027.
+- **SANAD — Backend and Database Development:** Completed the backend training program and multidisciplinary bootcamp in 2026. Training covered backend engineering, database design, software architecture, scalability, concurrency, distributed systems, event-driven architecture, Apache Kafka, microservices, and CI/CD. Final collaborative bootcamp project: Kart Nard.
+- **Natural Language Processing Training** — Syrian Association for AI & Entrepreneurship · February–May 2026.
+- **Bronze Medal** — World Robot Olympiad (WRO).
+
+## Current Engineering Interests
+
+- Designing reliable backend systems with clear domain boundaries and strong data consistency.
+- Distributed systems, event-driven workflows, concurrency, and resilient background processing.
+- Practical AI: computer vision, semantic retrieval, NLP, and privacy-conscious on-device inference.
+- Improving software quality through automated testing, observability, and performance measurement.
+
+## GitHub Activity
+
+Explore my repositories and pinned projects for implementation details, code, and project documentation. GitHub language statistics reflect repository composition, not engineering proficiency.
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Humamdaa&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="Humam Daas GitHub contribution and repository statistics" height="165" />
+</p>
+
+## Contact
 
 - **Portfolio:** [humam-portfolio-flax.vercel.app](https://humam-portfolio-flax.vercel.app/)
 - **LinkedIn:** [Humam Daas](https://www.linkedin.com/in/humam-daas-3a41b127a/)
+- **Email:** [homamdaas11@gmail.com](mailto:homamdaas11@gmail.com)
 - **GitHub:** [@Humamdaa](https://github.com/Humamdaa)
-
-I'm open to connecting with recruiters, developers, and engineering teams working on software products, backend platforms, AI applications, automation, and data-driven solutions.
 
 ---
 
-## 📈 GitHub Overview
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Humamdaa&show_icons=true&hide_border=true&theme=transparent)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Humamdaa&layout=compact&hide_border=true&theme=transparent)
+<p align="center">
+  <sub>Engineering dependable software, from data models and APIs to intelligent applications.</sub>
+</p>
