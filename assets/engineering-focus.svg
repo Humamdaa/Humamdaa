@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+<title id="title">Engineering focus areas</title>
+<desc id="desc">Four dark technical panels illustrating computer vision scanning, deep learning networks, data analysis dashboards, and natural language model processing.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1726"/><stop offset="1" stop-color="#14253a"/></linearGradient>
+ <linearGradient id="cyan" x2="1" y2="0"><stop stop-color="#55d7e8"/><stop offset="1" stop-color="#64e0b5"/></linearGradient>
+ <linearGradient id="bar" x2="0" y2="1"><stop stop-color="#62dfbf"/><stop offset="1" stop-color="#238a83"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="5"/></filter>
+ <style>
+  .head{font:600 20px Inter,Segoe UI,Arial,sans-serif;fill:#eaf3f8}
+  .sub{font:13px Inter,Segoe UI,Arial,sans-serif;fill:#91aabd}
+  .mono{font:12px ui-monospace,SFMono-Regular,Consolas,monospace;fill:#b9d1dc}
+  .line{stroke:#355267;stroke-width:1.2;fill:none}
+ </style>
+</defs>
+<rect width="1200" height="720" rx="26" fill="#f2f5f7"/>
+<!-- card 1 -->
+<g transform="translate(24 24)">
+ <rect width="564" height="322" rx="20" fill="#fff" stroke="#d9e1e7"/>
+ <rect x="14" y="14" width="536" height="224" rx="14" fill="url(#bg)"/>
+ <g transform="translate(44 38)">
+  <rect x="0" y="0" width="476" height="176" rx="8" fill="#101e2e" stroke="#547083"/>
+  <g class="mono" text-anchor="middle">
+   <text x="28" y="24">Q</text><text x="76" y="24">X</text><text x="124" y="24">B</text><text x="172" y="24">I</text><text x="220" y="24">N</text><text x="268" y="24">L</text><text x="316" y="24">P</text><text x="364" y="24">Z</text><text x="412" y="24">T</text><text x="460" y="24">R</text>
+   <text x="28" y="54">T</text><text x="76" y="54">C</text><text x="124" y="54">K</text><text x="172" y="54">V</text><text x="220" y="54">A</text><text x="268" y="54">S</text><text x="316" y="54">M</text><text x="364" y="54">R</text><text x="412" y="54">Q</text><text x="460" y="54">N</text>
+   <text x="28" y="84">Q</text><text x="76" y="84">V</text><text x="124" y="84">I</text><text x="172" y="84">S</text><text x="220" y="84">I</text><text x="268" y="84">O</text><text x="316" y="84">N</text><text x="364" y="84">Z</text><text x="412" y="84">T</text><text x="460" y="84">K</text>
+   <text x="28" y="114">T</text><text x="76" y="114">C</text><text x="124" y="114">K</text><text x="172" y="114">V</text><text x="220" y="114">A</text><text x="268" y="114">S</text><text x="316" y="114">M</text><text x="364" y="114">R</text><text x="412" y="114">Q</text><text x="460" y="114">N</text>
+   <text x="28" y="144">Q</text><text x="76" y="144">X</text><text x="124" y="144">B</text><text x="172" y="144">I</text><text x="220" y="144">N</text><text x="268" y="144">L</text><text x="316" y="144">P</text><text x="364" y="144">Z</text><text x="412" y="144">T</text><text x="460" y="144">R</text>
+  </g>
+  <rect x="38" y="66" width="300" height="25" rx="6" fill="#43d5b4" fill-opacity=".13" stroke="#59e0c1" stroke-width="1.5"/>
+  <path d="M0 103H476" stroke="#5be1c3" stroke-width="2" opacity=".8"><animate attributeName="d" values="M0 30H476;M0 150H476;M0 30H476" dur="5s" repeatCount="indefinite"/></path>
+  <circle cx="338" cy="78" r="10" fill="#59e0c1" opacity=".2" filter="url(#glow)"/>
+ </g>
+ <text class="head" x="282" y="275" text-anchor="middle">Computer Vision Scanner</text>
+ <text class="sub" x="282" y="301" text-anchor="middle">Grid detection · OCR · Perspective correction · Tracking</text>
+</g>
+<!-- card 2 -->
+<g transform="translate(612 24)">
+ <rect width="564" height="322" rx="20" fill="#fff" stroke="#d9e1e7"/>
+ <rect x="14" y="14" width="536" height="224" rx="14" fill="url(#bg)"/>
+ <g stroke="#4d6780" stroke-width="1.5" fill="none" opacity=".85">
+  <path d="M88 74L260 48L448 74M88 112L260 92L448 112M88 150L260 136L448 150M88 188L260 180L448 188"/>
+  <path d="M88 74L260 92L448 74M88 112L260 136L448 112M88 150L260 180L448 150"/>
+ </g>
+ <g fill="#76aefb">
+  <circle cx="88" cy="74" r="8"/><circle cx="88" cy="112" r="8"/><circle cx="88" cy="150" r="8"/><circle cx="88" cy="188" r="8"/>
+ </g>
+ <g fill="#b88bf4">
+  <circle cx="260" cy="48" r="9"/><circle cx="260" cy="92" r="9"/><circle cx="260" cy="136" r="9"/><circle cx="260" cy="180" r="9"/>
+ </g>
+ <g fill="#5ed9bd">
+  <circle cx="448" cy="74" r="8"/><circle cx="448" cy="112" r="8"/><circle cx="448" cy="150" r="8"/><circle cx="448" cy="188" r="8"/>
+ </g>
+ <g fill="#c4a4ff"><circle cx="260" cy="48" r="15" opacity=".16"><animate attributeName="r" values="12;19;12" dur="3s" repeatCount="indefinite"/></circle></g>
+ <text class="head" x="282" y="275" text-anchor="middle">Deep Learning Networks</text>
+ <text class="sub" x="282" y="301" text-anchor="middle">Neural architectures · Feature learning · Model inference</text>
+</g>
+<!-- card 3 -->
+<g transform="translate(24 374)">
+ <rect width="564" height="322" rx="20" fill="#fff" stroke="#d9e1e7"/>
+ <rect x="14" y="14" width="536" height="224" rx="14" fill="url(#bg)"/>
+ <path d="M56 204H510M56 54V204" class="line"/>
+ <g fill="url(#bar)">
+  <rect x="82" y="158" width="38" height="46" rx="5"><animate attributeName="height" values="46;65;46" dur="4s" repeatCount="indefinite"/></rect>
+  <rect x="148" y="130" width="38" height="74" rx="5"/><rect x="214" y="143" width="38" height="61" rx="5"/>
+  <rect x="280" y="104" width="38" height="100" rx="5"/><rect x="346" y="91" width="38" height="113" rx="5"/>
+  <rect x="412" y="66" width="38" height="138" rx="5"/>
+ </g>
+ <path d="M82 140L166 88L232 105L298 56L364 72L430 34L474 48" fill="none" stroke="#a9eee0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+ <g fill="#a9eee0"><circle cx="166" cy="88" r="4"/><circle cx="298" cy="56" r="4"/><circle cx="430" cy="34" r="4"/></g>
+ <g stroke="#5d8d9a" stroke-dasharray="3 6"><path d="M166 88V204M298 56V204M430 34V204"/></g>
+ <text class="head" x="282" y="275" text-anchor="middle">Data Analysis Dashboard</text>
+ <text class="sub" x="282" y="301" text-anchor="middle">KPI reporting · Data exploration · Visual analytics</text>
+</g>
+<!-- card 4 -->
+<g transform="translate(612 374)">
+ <rect width="564" height="322" rx="20" fill="#fff" stroke="#d9e1e7"/>
+ <rect x="14" y="14" width="536" height="224" rx="14" fill="url(#bg)"/>
+ <text x="282" y="54" text-anchor="middle" font-family="Inter,Segoe UI,Arial" font-size="13" letter-spacing="2" fill="#b9a8ee">LANGUAGE MODEL INFERENCE</text>
+ <g>
+  <rect x="40" y="91" width="96" height="62" rx="9" fill="#2b2445" stroke="#a68be9"/><rect x="166" y="91" width="96" height="62" rx="9" fill="#2b2445" stroke="#a68be9"/><rect x="292" y="91" width="96" height="62" rx="9" fill="#2b2445" stroke="#a68be9"/><rect x="418" y="91" width="96" height="62" rx="9" fill="#2b2445" stroke="#a68be9"/>
+  <g font-family="Inter,Segoe UI,Arial" font-size="16" fill="#f0eaff" text-anchor="middle"><text x="88" y="128">Text</text><text x="214" y="128">Tokens</text><text x="340" y="128">Model</text><text x="466" y="128">Output</text></g>
+  <g stroke="#b49df1" stroke-width="2" fill="none"><path d="M136 122H166M262 122H292M388 122H418"/></g>
+  <g fill="#b49df1"><circle cx="151" cy="122" r="3"/><circle cx="277" cy="122" r="3"/><circle cx="403" cy="122" r="3"/></g>
+ </g>
+ <g transform="translate(152 176)">
+  <rect x="0" y="0" width="26" height="14" rx="3" fill="#51417f"/><rect x="38" y="0" width="26" height="14" rx="3" fill="#6953a5"/><rect x="76" y="0" width="26" height="14" rx="3" fill="#8068c3"/><rect x="114" y="0" width="26" height="14" rx="3" fill="#9a7de0"/><rect x="152" y="0" width="26" height="14" rx="3" fill="#b29af0"/>
+  <rect x="190" y="0" width="26" height="14" rx="3" fill="#8b72d1"><animate attributeName="opacity" values=".35;1;.35" dur="2.8s" repeatCount="indefinite"/></rect>
+ </g>
+ <text class="head" x="282" y="275" text-anchor="middle">NLP &amp; LLM Processing</text>
+ <text class="sub" x="282" y="301" text-anchor="middle">Text tokenization · Embeddings · Controlled AI integration</text>
+</g>
+</svg>
